@@ -1,0 +1,42 @@
+.header {
+    padding: 30px 0 27px;
+}
+
+.header-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.header__logo {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    text-decoration: none;
+    gap: 6px;
+}
+
+.header__logo span {
+    color: #0a143a;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 28px;
+}
+
+.header__menu {
+    width: 30px;
+    height: 19px;
+    display: none;
+}
+
+@media (max-width: 786px) {
+    .header__controls {
+        display: none;
+    }
+
+    .header__menu {
+        display: block;
+    }
+
+}
