@@ -5,7 +5,8 @@ export const allCards = [
         price: 170,
         address: 'Казань, р-н Вахитовский',
         date: '10 июля 11:39',
-        image: "./image/cards/card-01.png",
+        image: "/image/cards/card-01.png",
+        description: 'Продаю не спеша самокат в хорошем состоянии.'
     },
     {
         id: 1,
@@ -13,7 +14,9 @@ export const allCards = [
         price: 175,
         address: 'Казань, р-н Вахитовский',
         date: '10 июля 11:39',
-        image: "./image/cards/card-01.png",
+        image: "/image/cards/card-01.png",
+        description: 'Продаю не спеша самокат в хорошем состоянии.'
+
     },
     {
         id: 2,
@@ -21,7 +24,9 @@ export const allCards = [
         price: 180,
         address: 'Казань, р-н Вахитовский',
         date: '10 июля 11:39',
-        image: "./image/cards/card-01.png",
+        image: "/image/cards/card-01.png",
+        description: 'Продаю не спеша самокат в хорошем состоянии.'
+
     },
     {
         id: 3,
@@ -29,7 +34,9 @@ export const allCards = [
         price: 185,
         address: 'Казань, р-н Вахитовский',
         date: '10 июля 11:39',
-        image: "./image/cards/card-01.png",
+        image: "/image/cards/card-01.png",
+        description: 'Продаю не спеша самокат в хорошем состоянии.'
+
     },
     {
         id: 4,
@@ -37,7 +44,9 @@ export const allCards = [
         price: 190,
         address: 'Казань, р-н Вахитовский',
         date: '10 июля 11:39',
-        image: "./image/cards/card-01.png",
+        image: "/image/cards/card-01.png",
+        description: 'Продаю не спеша самокат в хорошем состоянии.'
+
     },
     {
         id: 5,
@@ -45,6 +54,8 @@ export const allCards = [
         price: 195,
         address: 'Казань, р-н Вахитовский',
         date: '10 июля 11:39',
-        image: "./image/cards/card-01.png",
+        image: "/image/cards/card-01.png",
+        description: 'Продаю не спеша самокат в хорошем состоянии.'
+
     }
 ];
